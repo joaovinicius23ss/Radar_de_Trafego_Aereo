@@ -28,7 +28,7 @@ João Vinícius
 
 O radar possui:
 
-- **Centro:** C = (400, 300)
+- **Centro:** C = (400, 230)
 - **Raio:** R = 200 pixels
 
 O círculo do radar é desenhado apenas com sua borda, sem preenchimento.
